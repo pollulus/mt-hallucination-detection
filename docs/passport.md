@@ -12,6 +12,8 @@
 
 **Формат отчетности:** репозиторий
 
+**Ссылка на материалы:** пилотный корпус, классификация ошибок и правила разметки https://docs.google.com/spreadsheets/d/1OTUOhaW9DZyxIfr0KT9I-JUpX87LX6Fu6-ddUUnlTOo/edit?usp=sharing
+
 ---
 
 ## Проблема
